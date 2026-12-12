@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chá de Panela - Luiza</title>
+<meta name="claude:search" content="Lista de presentes de chá de panela para um studio novo. Os convidados filtram por preço e categoria, veem ilustrações, especificações e lojas de cada item e marcam o presente como comprado, que fica em preto e branco para ninguém repetir. Visual colorido em verde-água, terracota e vermelho, como uma lista de casamento ou registry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eaf7f4,#0f2a28);--ink:light-dark(#173a37,#e8f6f2);--soft:light-dark(#4d6b67,#a9c9c3);--card:light-dark(#ffffff,#163633);--line:light-dark(#c9e6e0,#2a4f4b);--agua:light-dark(#8fd3c9,#1f5650);--terra:#b4532f;--lar:#f08a2c;--deep:#173a37}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--lar);outline-offset:2px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--agua);padding:44px 16px 0;position:relative;overflow:hidden}
+.hero::after{content:"";display:block;height:46px;margin:28px -16px 0;background:conic-gradient(from 45deg,var(--terra) 25%,var(--lar) 0 50%,var(--terra) 0 75%,var(--lar) 0) 0 0/46px 46px}
+.hw{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero h1{font:400 clamp(44px,8vw,84px)/1 Shrikhand,Figtree,serif;color:var(--terra);letter-spacing:.5px}
+.hero h1 span{display:block;color:var(--deep);font-size:.62em;margin-top:6px}
+:root[data-theme=dark] .hero h1 span{color:#e8f6f2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1 span{color:#e8f6f2}}
+.hero p{max-width:34em;margin:12px 0 0;font-size:17px}
+.hero svg{width:100%;height:auto;max-height:280px}
+@media(max-width:700px){.hw{grid-template-columns:1fr}.hero svg{max-height:180px}}
+.ev{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;margin-top:18px}
+.ev div{background:rgb(255 255 255/.55);border-radius:14px;padding:10px 14px}
+:root[data-theme=dark] .ev div{background:rgb(0 0 0/.25)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ev div{background:rgb(0 0 0/.25)}}
+.ev span{display:block;font-size:13px;color:var(--soft)}
+.ev b{display:block;font-size:16px;line-height:1.3}
+.ev small{display:block;font-size:13px;margin-top:2px}
+@media(max-width:700px){.ev{grid-template-columns:1fr 1fr}.ev div:nth-child(2){grid-column:1/-1;order:3}}
+.map{display:inline-block;margin-top:12px;font-weight:700;color:var(--terra)}
+.how{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:15px}
+.how span::before{content:"";display:inline-block;width:12px;height:12px;background:var(--lar);margin-right:8px;transform:rotate(45deg)}
+</style>
+<header class="hero">
+<div class="hw">
+<div>
+<h1>Chá de Panela<span>Luiza</span></h1>
+<p>Dia <b>30 de janeiro</b> vai ser uma noite divertida de pizzas no salão do condomínio, para estrear o studio novo! Escolhe um presente, compra onde quiser e marca aqui que já comprou: o item fica em preto e branco e ninguém repete.</p>
+<div class="ev"><div><span>Quando</span><b>30/01, à noite</b></div><div><span>Onde</span><b>Salão do condomínio · R. Ana Cintra, 266, Campos Elíseos, São Paulo</b><small>Na frente do metrô Santa Cecília · CEP 01201-060</small></div><div><span>Entregas</span><b>Apto 702</b></div></div>
+<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Ana+Cintra,+266+-+Campos+El%C3%ADseos,+S%C3%A3o+Paulo+-+SP,+01201-060" target="_blank" rel="noopener">Abrir no mapa</a>
+<div class="how"><span>Filtre por preço</span><span>Veja cor e medida</span><span>Achou parecido? Vale também</span></div>
+</div>
+<svg viewBox="0 0 400 260" aria-hidden="true">
+<ellipse cx="200" cy="236" rx="170" ry="14" fill="#173a37" opacity=".12"/>
+<path d="M150 70c-10-20 10-30 0-50M200 64c-10-20 10-30 0-50M250 70c-10-20 10-30 0-50" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".85"/>
+<rect x="110" y="96" width="180" height="120" rx="22" fill="#f08a2c"/>
+<rect x="100" y="86" width="200" height="22" rx="11" fill="#b4532f"/>
+<rect x="186" y="70" width="28" height="18" rx="8" fill="#173a37"/>
+<rect x="62" y="120" width="52" height="14" rx="7" fill="#173a37"/>
+<rect x="286" y="120" width="52" height="14" rx="7" fill="#173a37"/>
+<path d="M130 150h140" stroke="#fff" stroke-width="5" opacity=".35" stroke-linecap="round"/>
+<g transform="translate(300 150)"><path d="M10 0h44l-6 70H16z" fill="#c8643b"/><path d="M32 2c-14-24-34-20-38-34 16-2 30 8 38 34zM32 2c6-26 22-34 36-30-2 16-18 22-36 30z" fill="#2f8f83"/></g>
+<g transform="translate(36 168)"><rect width="70" height="54" rx="10" fill="#b4532f"/><path d="M70 14h12a10 10 0 0 1 0 22H70" stroke="#b4532f" stroke-width="8" fill="none"/></g>
+</svg>
+</div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--deep);color:#e8f6f2}
+.bw{max-width:1240px;margin:auto;padding:12px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid #3f6763;background:transparent;color:#e8f6f2;font-weight:500}
+.chip.jump{display:inline-flex;align-items:center;text-decoration:none;border-color:var(--lar);color:var(--lar);font-weight:700}
+.chip[aria-pressed=true]{background:var(--lar);color:#173a37;border-color:var(--lar);font-weight:700}
+.sep{width:1px;height:28px;background:#3f6763}
+.tog{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px}
+.tog input{width:20px;height:20px;accent-color:var(--lar)}
+.count{margin-left:auto;color:#a9c9c3;font-size:14px}
+@media(max-width:700px){.sep{display:none}.count{margin-left:0;width:100%}}
+</style>
+<nav class="bar" aria-label="Filtros">
+<div class="bw">
+<div class="chips" id="prices"></div>
+<span class="sep"></span>
+<div class="chips" id="cats"></div>
+<label class="tog"><input type="checkbox" id="hide"> Esconder os já comprados</label>
+<span class="count" id="count"></span>
+</div>
+</nav>
+
+<style>
+main{max-width:1240px;margin:auto;padding:24px 16px 60px}
+.note{color:var(--soft);font-size:14px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:20px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:28px 28px 10px 10px;overflow:hidden;display:flex;flex-direction:column;transition:filter .3s,opacity .3s}
+.pic{background:var(--tone);aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.pic svg{width:72%;height:auto}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card h3{font-size:20px;font-weight:800}
+.price{font-weight:800;font-size:19px;white-space:nowrap;color:var(--terra)}
+.price small{display:block;font-weight:400;font-size:13px;color:var(--soft);text-align:right}
+.specs{margin:0;padding:0;list-style:none;font-size:15px}
+.specs li{padding:3px 0;border-bottom:1px dashed var(--line)}
+.specs b{font-weight:500}
+.alt{font-size:14px;color:var(--soft);margin:0}
+.shops{display:flex;flex-wrap:wrap;gap:6px}
+.shops a{font-size:14px;padding:8px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink);text-decoration:none}
+.shops a:hover{border-color:var(--ink)}
+.buy{margin-top:auto;min-height:48px;border:0;border-radius:12px;background:var(--lar);color:#173a37;font-weight:800;font-size:16px}
+.buy:hover{background:#ff9a3d}
+.card.done{filter:grayscale(1);opacity:.62}
+.card.done .buy{background:#777;color:#fff}
+.tag{position:absolute;top:12px;left:12px;background:#173a37;color:#fff;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;display:none}
+.card.done .tag{display:block}
+.who{font-size:14px;margin:0;display:none}
+.card.done .who{display:block}
+.undo{background:none;border:0;color:var(--ink);text-decoration:underline;font-size:14px;padding:6px 0;display:none}
+.card.mine .undo{display:inline}
+.empty{padding:40px 0;color:var(--soft);display:none}
+</style>
+<main>
+<p class="note">Preços aproximados de referência (dezembro de 2026). Mudam todo dia: o "a partir de" é só para você ter uma ideia.</p>
+<div class="grid" id="grid"></div>
+<p class="empty" id="empty">Nada nessa faixa agora. Tenta outro filtro.</p>
+</main>
+
+<style>
+.vaq{background:var(--agua);padding:44px 16px}
+.vw{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+@media(max-width:800px){.vw{grid-template-columns:1fr}}
+.vaq h2{font:400 clamp(30px,5vw,44px)/1.05 Shrikhand,serif;color:var(--terra)}
+.vaq p{margin:10px 0 0;max-width:34em}
+.bat{display:flex;align-items:center;gap:6px}
+.cell{flex:1;height:96px;border:5px solid var(--deep);border-radius:18px;padding:6px;background:var(--card);position:relative}
+.fill{height:100%;width:0;border-radius:10px;background:repeating-linear-gradient(90deg,var(--lar) 0 calc(20% - 6px),transparent calc(20% - 6px) 20%);transition:width .8s}
+.nub{width:14px;height:40px;background:var(--deep);border-radius:0 8px 8px 0}
+.pct{position:absolute;inset:0;display:grid;place-items:center;font:800 26px Figtree,sans-serif;color:var(--deep)}
+.raised{margin-top:10px;font-size:17px}
+.raised b{color:var(--terra);font-size:20px}
+.vf{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.vf input{min-height:48px;font:16px Figtree,sans-serif;padding:0 14px;border-radius:12px;border:2px solid var(--deep);background:var(--card);color:var(--ink)}
+.vf .v{width:150px}.vf .n{flex:1;min-width:160px}
+.vf button{min-height:48px;padding:0 20px;border:0;border-radius:12px;background:var(--lar);color:#173a37;font-weight:800;font-size:16px}
+.pix{margin-top:18px;background:var(--card);border:2px dashed var(--terra);border-radius:14px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.pix b{font-size:19px;letter-spacing:.3px}
+.pix button{min-height:44px;padding:0 16px;border-radius:10px;border:2px solid var(--terra);background:transparent;color:var(--terra);font-weight:700}
+.vmsg{margin-top:10px;font-size:15px;min-height:1.4em}
+</style>
+<section class="vaq" id="vaquinha">
+<div class="vw">
+<div>
+<h2>Não achou o que queria?</h2>
+<p>Você pode somar na marcenaria da cozinha: os armários verde-sálvia, a torre do micro e o gavetão das vassouras. É o item mais caro do apê. Cada valor enche um pouco a bateria.</p>
+<div class="pix"><span>Pix (CPF)<br><b id="pixk">493.495.188-13</b></span><button type="button" id="pixc">Copiar chave Pix</button></div>
+</div>
+<div>
+<div class="bat" aria-hidden="true"><div class="cell"><div class="fill" id="fill"></div><div class="pct" id="pct">0%</div></div><div class="nub"></div></div>
+<p class="raised"><b id="sum">R$ 0</b> de R$ 7.500 (estimativa da marcenaria)</p>
+<form class="vf" id="vf"><label class="sr" for="vv" style="position:absolute;left:-9999px">Valor</label><input class="v" id="vv" inputmode="decimal" placeholder="R$ 50" autocomplete="off"><label for="vn" style="position:absolute;left:-9999px">Seu nome</label><input class="n" id="vn" maxlength="40" placeholder="Seu nome (opcional)"><button type="submit">Vou ajudar com esse valor</button></form>
+<p class="vmsg" id="vmsg" role="status">Faça o Pix e registre aqui o valor para a bateria subir.</p>
+</div>
+</div>
+</section>
+<style>
+.dlg{position:fixed;inset:0;background:rgb(0 0 0/.45);display:none;place-items:center;padding:16px;z-index:20}
+.dlg.on{display:grid}
+.box{background:var(--card);color:var(--ink);border-radius:18px;padding:22px;max-width:420px;width:100%}
+.box h2{font:400 28px/1.1 Shrikhand,serif;color:var(--terra);margin-bottom:8px}
+.box p{margin:0 0 14px;font-size:15px;color:var(--soft)}
+.box input{width:100%;font:16px Figtree,sans-serif;padding:12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.row{display:flex;gap:10px;margin-top:16px;justify-content:flex-end;flex-wrap:wrap}
+.row button{min-height:44px;padding:0 18px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);font-weight:500}
+.row .ok{background:var(--lar);border-color:var(--lar);color:#173a37;font-weight:800}
+.msg{margin-top:12px;font-size:15px}
+footer{background:var(--terra);color:#fff;padding:32px 16px;text-align:center;font-size:16px}
+footer b{font:400 26px Shrikhand,serif;display:block;margin-bottom:4px}
+</style>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dt">
+<div class="box">
+<h2 id="dt">Vai dar esse?</h2>
+<p id="dd"></p>
+<label for="nm" style="font-size:15px">Seu nome (opcional, aparece para todos)</label>
+<input id="nm" maxlength="40" autocomplete="name">
+<div class="msg" id="dm" role="status"></div>
+<div class="row"><button id="dc" type="button">Cancelar</button><button class="ok" id="dok" type="button">Já comprei, marcar</button></div>
+</div>
+</div>
+<footer><b>Obrigada!</b>Cada presente vai morar no studio 702 comigo.</footer>
+
+<script>
+{
+const T={agua:'#c6ece5',terra:'#f4d3c2',sal:'#d6efe9',red:'#fcdcc0',lar:'#fde2c6'};
+const I={
+panela:c=>`<rect x="22" y="34" width="76" height="40" rx="10" fill="${c}"/><rect x="18" y="28" width="84" height="10" rx="5" fill="#173a37"/><rect x="54" y="20" width="12" height="9" rx="4" fill="#173a37"/><rect x="4" y="44" width="20" height="7" rx="3" fill="#173a37"/><rect x="96" y="44" width="20" height="7" rx="3" fill="#173a37"/>`,
+frig:c=>`<ellipse cx="46" cy="50" rx="38" ry="14" fill="#173a37"/><ellipse cx="46" cy="47" rx="32" ry="10" fill="${c}"/><rect x="80" y="44" width="36" height="8" rx="4" fill="#8a5a3c"/>`,
+chal:c=>`<path d="M30 30h50l8 46H22z" fill="${c}"/><path d="M80 38c18 0 18 30 0 30" stroke="#173a37" stroke-width="7" fill="none"/><path d="M30 40L12 30" stroke="${c}" stroke-width="8" stroke-linecap="round"/><rect x="40" y="22" width="30" height="9" rx="4" fill="#173a37"/><rect x="18" y="76" width="74" height="6" rx="3" fill="#173a37"/>`,
+air:c=>`<rect x="28" y="12" width="64" height="70" rx="18" fill="${c}"/><rect x="36" y="46" width="48" height="28" rx="8" fill="#173a37"/><rect x="52" y="56" width="16" height="6" rx="3" fill="#fff"/><circle cx="60" cy="28" r="7" fill="#fff"/>`,
+esc:c=>`<path d="M10 20v60M110 20v60" stroke="#173a37" stroke-width="6"/><path d="M10 26h100" stroke="#173a37" stroke-width="5"/><g fill="${c}"><rect x="22" y="34" width="6" height="34" rx="3"/><rect x="34" y="34" width="6" height="34" rx="3"/><rect x="46" y="34" width="6" height="34" rx="3"/></g><circle cx="80" cy="50" r="16" fill="#fff" stroke="#173a37" stroke-width="3"/>`,
+faca:c=>`<rect x="18" y="20" width="34" height="62" rx="6" fill="#8a5a3c"/><path d="M60 80l10-62 8 2-4 60z" fill="#c9d2d0"/><rect x="64" y="72" width="12" height="12" rx="3" fill="${c}"/><path d="M84 80l14-58 8 2-8 56z" fill="#c9d2d0"/><rect x="88" y="72" width="12" height="12" rx="3" fill="${c}"/><rect x="24" y="12" width="8" height="12" fill="#173a37"/><rect x="36" y="12" width="8" height="12" fill="#173a37"/>`,
+tabua:c=>`<rect x="14" y="22" width="80" height="50" rx="14" fill="#b07a4f"/><rect x="92" y="38" width="20" height="16" rx="8" fill="#b07a4f"/><circle cx="104" cy="46" r="4" fill="${c}"/><path d="M28 36h50" stroke="#8a5a3c" stroke-width="3" opacity=".5"/>`,
+util:c=>`<g transform="rotate(-12 60 45)"><rect x="28" y="10" width="8" height="54" rx="4" fill="#8a5a3c"/><ellipse cx="32" cy="72" rx="12" ry="10" fill="${c}"/><rect x="56" y="10" width="8" height="54" rx="4" fill="#8a5a3c"/><rect x="50" y="62" width="20" height="18" rx="4" fill="${c}"/><rect x="84" y="10" width="8" height="54" rx="4" fill="#8a5a3c"/><path d="M78 62h20v14a10 10 0 0 1-20 0z" fill="${c}"/></g>`,
+pote:c=>`<rect x="14" y="40" width="40" height="40" rx="6" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><rect x="12" y="32" width="44" height="10" rx="4" fill="${c}"/><rect x="62" y="28" width="46" height="52" rx="6" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><rect x="60" y="20" width="50" height="10" rx="4" fill="${c}"/><rect x="18" y="58" width="32" height="18" fill="#ee8a3c" opacity=".6"/><rect x="66" y="50" width="38" height="26" fill="#8fa98a" opacity=".6"/>`,
+temp:c=>[18,44,70].map((x,i)=>`<rect x="${x}" y="30" width="22" height="48" rx="5" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><rect x="${x}" y="22" width="22" height="10" rx="3" fill="${c}"/><rect x="${x+3}" y="50" width="16" height="25" fill="${['#d7263d','#ee8a3c','#8fa98a'][i]}"/>`).join('')+`<rect x="96" y="30" width="22" height="48" rx="5" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><rect x="96" y="22" width="22" height="10" rx="3" fill="${c}"/>`,
+prato:c=>`<ellipse cx="60" cy="52" rx="48" ry="26" fill="#fff" stroke="#173a37" stroke-width="3"/><ellipse cx="60" cy="50" rx="30" ry="15" fill="none" stroke="${c}" stroke-width="5"/><ellipse cx="60" cy="40" rx="30" ry="10" fill="#fff" stroke="#173a37" stroke-width="3"/>`,
+talher:c=>`<path d="M34 12v24a6 6 0 0 0 12 0V12M40 40v42" stroke="#173a37" stroke-width="5" stroke-linecap="round" fill="none"/><ellipse cx="62" cy="26" rx="9" ry="14" fill="#173a37"/><path d="M62 38v44" stroke="#173a37" stroke-width="5" stroke-linecap="round"/><path d="M84 12c10 10 10 30 0 36v34" stroke="#173a37" stroke-width="5" fill="none" stroke-linecap="round"/><rect x="20" y="78" width="80" height="6" rx="3" fill="${c}"/>`,
+copo:c=>[20,48,76].map(x=>`<path d="M${x} 24h24l-3 54h-18z" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><path d="M${x+2} 50h20l-2 26h-16z" fill="${c}" opacity=".7"/>`).join(''),
+caneca:c=>`<rect x="20" y="26" width="44" height="50" rx="8" fill="${c}"/><path d="M64 38c16 0 16 26 0 26" stroke="${c}" stroke-width="7" fill="none"/><rect x="74" y="40" width="30" height="36" rx="6" fill="#173a37"/><path d="M104 48c10 0 10 18 0 18" stroke="#173a37" stroke-width="5" fill="none"/>`,
+pano:c=>`<path d="M30 14h60v64H30z" fill="#fff" stroke="#173a37" stroke-width="3"/><path d="M30 26h60M30 66h60" stroke="${c}" stroke-width="6"/><path d="M44 14v64M76 14v64" stroke="${c}" stroke-width="2" opacity=".5"/>`,
+toalha:c=>`<rect x="20" y="16" width="80" height="12" rx="6" fill="#173a37"/><rect x="28" y="24" width="64" height="58" rx="4" fill="${c}"/><path d="M28 70h64" stroke="#fff" stroke-width="5" opacity=".7"/><rect x="40" y="24" width="12" height="58" fill="#fff" opacity=".2"/>`,
+cama:c=>`<rect x="10" y="20" width="100" height="56" rx="8" fill="#fff" stroke="#173a37" stroke-width="3"/><rect x="10" y="44" width="100" height="32" rx="6" fill="${c}"/><rect x="18" y="26" width="38" height="16" rx="6" fill="#e8f3f2"/><rect x="64" y="26" width="38" height="16" rx="6" fill="#e8f3f2"/>`,
+tapete:c=>`<rect x="14" y="26" width="92" height="44" rx="22" fill="${c}"/><rect x="24" y="34" width="72" height="28" rx="14" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 5"/>`,
+cafe:c=>`<rect x="34" y="20" width="44" height="58" rx="6" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><rect x="38" y="44" width="36" height="30" fill="#6b3f26"/><path d="M56 6v40" stroke="#173a37" stroke-width="4"/><rect x="30" y="16" width="52" height="8" rx="3" fill="${c}"/><path d="M78 32c14 0 14 28 0 28" stroke="${c}" stroke-width="6" fill="none"/>`,
+mixer:c=>`<rect x="46" y="8" width="28" height="48" rx="12" fill="${c}"/><rect x="56" y="54" width="8" height="18" fill="#c9d2d0"/><path d="M48 72h24l-4 10h-16z" fill="#c9d2d0"/><circle cx="60" cy="24" r="5" fill="#fff"/>`,
+planta:c=>`<path d="M40 54h40l-6 30H46z" fill="#c8643b"/><path d="M60 56C52 30 30 30 22 18c18-4 34 10 38 38zM60 56c4-28 22-40 38-38-6 16-22 26-38 38zM60 56c-2-20 2-36 8-46 6 14 2 32-8 46z" fill="${c}"/>`,
+pend:c=>`<path d="M60 2v26" stroke="#173a37" stroke-width="3"/><path d="M38 60l10-32h24l10 32z" fill="${c}"/><ellipse cx="60" cy="62" rx="12" ry="5" fill="#fde3a0"/><path d="M48 70l-8 14M60 72v16M72 70l8 14" stroke="#fde3a0" stroke-width="3" stroke-linecap="round"/>`,
+lixo:c=>`<rect x="10" y="30" width="100" height="10" rx="2" fill="#ddd2c4"/><ellipse cx="60" cy="31" rx="20" ry="5" fill="#c9d2d0" stroke="#173a37" stroke-width="2"/><path d="M44 40h32l-4 40H48z" fill="${c}" opacity=".7"/>`,
+cook:c=>`<rect x="18" y="20" width="84" height="56" rx="8" fill="#173a37"/><circle cx="44" cy="48" r="16" fill="none" stroke="${c}" stroke-width="3"/><circle cx="78" cy="48" r="13" fill="none" stroke="${c}" stroke-width="3"/><rect x="40" y="68" width="40" height="4" rx="2" fill="#5b6765"/>`,
+mesa:c=>`<ellipse cx="60" cy="30" rx="44" ry="12" fill="#b07a4f"/><rect x="56" y="38" width="8" height="38" fill="#173a37"/><ellipse cx="60" cy="80" rx="20" ry="5" fill="#173a37"/><rect x="8" y="52" width="16" height="26" fill="${c}"/><rect x="6" y="48" width="20" height="6" rx="3" fill="${c}"/><rect x="96" y="52" width="16" height="26" fill="${c}"/><rect x="94" y="48" width="20" height="6" rx="3" fill="${c}"/>`,
+liq:c=>`<path d="M38 10h44l-6 46H44z" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><path d="M42 34h36l-3 20H45z" fill="${c}" opacity=".75"/><rect x="34" y="4" width="52" height="8" rx="3" fill="#173a37"/><path d="M40 56h40l6 26H34z" fill="${c}"/><circle cx="60" cy="70" r="5" fill="#fff"/>`,
+gel:c=>`<rect x="34" y="4" width="52" height="82" rx="6" fill="${c}"/><path d="M34 32h52" stroke="#173a37" stroke-width="2"/><rect x="40" y="12" width="4" height="14" rx="2" fill="#173a37"/><rect x="40" y="40" width="4" height="24" rx="2" fill="#173a37"/><rect x="38" y="84" width="6" height="4" fill="#173a37"/><rect x="76" y="84" width="6" height="4" fill="#173a37"/>`,
+lixb:c=>`<path d="M40 30h40l-5 52H45z" fill="${c}"/><rect x="36" y="22" width="48" height="10" rx="5" fill="#173a37"/><rect x="54" y="16" width="12" height="7" rx="3" fill="#173a37"/><path d="M50 40v34M60 40v34M70 40v34" stroke="#fff" stroke-width="2" opacity=".4"/>`,
+box:c=>`<rect x="20" y="8" width="80" height="78" rx="3" fill="#e8f3f2" stroke="#173a37" stroke-width="3"/><rect x="24" y="12" width="36" height="70" fill="${c}" opacity=".35"/><rect x="58" y="12" width="38" height="70" fill="${c}" opacity=".2"/><path d="M20 10h80" stroke="#173a37" stroke-width="5"/><rect x="54" y="40" width="4" height="16" rx="2" fill="#173a37"/>`,
+chuv:c=>`<path d="M30 14h40v10" stroke="#173a37" stroke-width="5" fill="none"/><rect x="56" y="22" width="30" height="20" rx="6" fill="${c}"/><ellipse cx="71" cy="44" rx="20" ry="6" fill="#173a37"/><g stroke="#4fb3a8" stroke-width="3" stroke-linecap="round"><path d="M58 54l-4 12M66 54l-2 14M76 54l2 14M84 54l4 12M71 56v20"/></g>`,
+mesar:c=>`<ellipse cx="60" cy="26" rx="46" ry="12" fill="${c}"/><rect x="56" y="34" width="8" height="42" fill="#173a37"/><ellipse cx="60" cy="80" rx="18" ry="5" fill="#173a37"/>`,
+espe:c=>`<rect x="26" y="8" width="68" height="74" rx="4" fill="${c}"/><rect x="31" y="16" width="28" height="60" rx="2" fill="#dbe9e7"/><rect x="61" y="16" width="28" height="60" rx="2" fill="#dbe9e7"/><path d="M30 12h60" stroke="#fde3a0" stroke-width="4" stroke-linecap="round"/><path d="M36 26l10-8M66 26l10-8" stroke="#fff" stroke-width="3" opacity=".7"/>`,
+filtro:c=>`<path d="M40 8h40l4 38H36z" fill="${c}"/><path d="M36 46h48l-4 36H40z" fill="${c}"/><path d="M38 28h44M38 62h44" stroke="#fff" stroke-width="3" opacity=".7"/><path d="M44 18l6 6 6-6 6 6 6-6 6 6" stroke="#f08a2c" stroke-width="2.5" fill="none"/><path d="M44 72l6-6 6 6 6-6 6 6 6-6" stroke="#2f8f83" stroke-width="2.5" fill="none"/><rect x="84" y="62" width="10" height="5" rx="2" fill="#173a37"/>`,
+rede:c=>`<path d="M8 20v60M112 20v60" stroke="#173a37" stroke-width="5"/><path d="M10 26C30 30 30 60 60 64s40-34 50-38" stroke="#173a37" stroke-width="2" fill="none"/><path d="M26 34c10 40 58 40 68 0z" fill="${c}"/><path d="M34 44h52" stroke="#fff" stroke-width="3" opacity=".6"/>`
+};
+const ico=(k,c)=>`<svg viewBox="0 0 120 90" aria-hidden="true">${I[k](c)}</svg>`;
+const S={m:['Magalu',q=>`https://www.magazineluiza.com.br/busca/${encodeURIComponent(q).replace(/%20/g,'+')}/`],ml:['Mercado Livre',q=>`https://lista.mercadolivre.com.br/${encodeURIComponent(q.replace(/ /g,'-'))}`],a:['Amazon',q=>`https://www.amazon.com.br/s?k=${encodeURIComponent(q)}`],s:['Shopee',q=>`https://shopee.com.br/search?keyword=${encodeURIComponent(q)}`],b:['Buscapé',q=>`https://www.buscape.com.br/search?q=${encodeURIComponent(q)}`]};
+const R='#e0742a',A='#2f8f83',TE='#b4532f',SA='#3fa597',LA='#f08a2c';
+const items=[
+{id:'cacarola24',n:'Caçarola grande 24 cm',p:120,cat:'Cozinha',k:'panela',c:A,t:'agua',sp:[['Fogão','indução (o fundo tem que grudar ímã)'],['Tamanho','24 cm, com tampa'],['Linha e cor','Linha Mimo Style Pratic Cook verde-água (todas as peças da mesma linha e cor)']],alt:'Peça avulsa do jogo. Se a loja só vender o jogo fechado, dá para juntar com quem marcou as outras peças. Quer dar o jogo inteiro? Marque as 5 peças.',q:'mimo style pratic cook verde agua',sh:['m','ml','a']},
+{id:'cacarola20',n:'Caçarola média 20 cm',p:100,cat:'Cozinha',k:'panela',c:A,t:'agua',sp:[['Fogão','indução'],['Tamanho','20 cm, com tampa'],['Linha e cor','Linha Mimo Style Pratic Cook verde-água (todas as peças da mesma linha e cor)']],alt:'Peça avulsa do jogo. Tem que ser da mesma linha e cor das outras. Quer dar o jogo inteiro? Marque as 5 peças.',q:'mimo style pratic cook verde agua',sh:['m','ml','a']},
+{id:'panela16',n:'Panelinha 16 cm',p:80,cat:'Cozinha',k:'panela',c:A,t:'agua',sp:[['Fogão','indução'],['Tamanho','16 cm (para molho e arroz pequeno)'],['Linha e cor','Linha Mimo Style Pratic Cook verde-água (todas as peças da mesma linha e cor)']],alt:'Peça avulsa do jogo. Tem que ser da mesma linha e cor das outras. Quer dar o jogo inteiro? Marque as 5 peças.',q:'mimo style pratic cook verde agua',sh:['m','ml','a']},
+{id:'frigideira',n:'Frigideira 24 cm',p:80,cat:'Cozinha',k:'frig',c:A,t:'agua',sp:[['Fogão','indução'],['Tamanho','24 cm, antiaderente'],['Linha e cor','Linha Mimo Style Pratic Cook verde-água (todas as peças da mesma linha e cor)']],alt:'Peça avulsa do jogo. Tem que ser da mesma linha e cor das outras. Quer dar o jogo inteiro? Marque as 5 peças.',q:'mimo style pratic cook frigideira verde agua',sh:['m','ml','a']},
+{id:'bule',n:'Bule (chaleira de fogão)',p:90,cat:'Cozinha',k:'chal',c:A,t:'agua',sp:[['Fogão','indução'],['Capacidade','1 a 2 L'],['Linha e cor','Linha Mimo Style Pratic Cook verde-água (todas as peças da mesma linha e cor)']],alt:'Da mesma linha e cor das panelas. Quer dar o jogo inteiro? Marque as 5 peças.',q:'mimo style chaleira verde agua',sh:['m','ml','a']},
+{id:'airfryer',n:'Air fryer',p:450,cat:'Cozinha',k:'air',c:'#2f3b3a',t:'sal',sp:[['Capacidade','4 L (cabe numa bancada pequena)'],['Voltagem','220 V'],['Cor','preta ou inox']],alt:'Ex.: Mondial AFN-40. Até 5 L serve.',q:'air fryer 4 litros 220v',sh:['m','b','a']},
+{id:'escorredor',n:'Escorredor suspenso',p:80,cat:'Cozinha',k:'esc',c:R,t:'red',sp:[['Largura','65 cm (não 85)'],['Material','aço preto'],['Tipo','vai por cima da pia']],alt:'Modelos de 62 a 70 cm também servem.',q:'escorredor suspenso 65cm preto',sh:['ml','m','a']},
+{id:'utensilios',n:'Kit de utensílios de silicone',p:80,cat:'Cozinha',k:'util',c:SA,t:'sal',sp:[['Peças','espátula, concha, colher'],['Cabo','madeira'],['Cor','verde-sálvia ou terracota']],alt:'Qualquer kit com cabo de madeira.',q:'kit utensilios silicone cabo madeira',sh:['s','ml','m']},
+{id:'potes',n:'Potes herméticos de vidro',p:120,cat:'Cozinha',k:'pote',c:'#b07a4f',t:'lar',sp:[['Quantidade','kit de 4 a 6'],['Material','vidro com tampa de bambu ou plástico'],['Uso','despensa e geladeira']],alt:'Vidro com tampa que veda.',q:'kit potes vidro hermetico tampa bambu',sh:['m','ml','s']},
+{id:'temperos',n:'Porta-temperos',p:70,cat:'Cozinha',k:'temp',c:'#b07a4f',t:'terra',sp:[['Quantidade','8 a 12 potinhos'],['Material','vidro'],['Detalhe','tampa de bambu ou inox']],alt:'Giratório ou de prateleira.',q:'porta temperos vidro tampa bambu',sh:['s','ml','m']},
+{id:'tapete',n:'Tapete de banheiro',p:50,cat:'Banho e cama',k:'tapete',c:SA,t:'sal',sp:[['Tamanho','40 × 60 cm'],['Material','algodão ou antiderrapante'],['Cor','verde-sálvia ou terracota']],alt:'Qualquer um antiderrapante.',q:'tapete banheiro algodao verde',sh:['m','s','ml']},
+{id:'plantas',n:'Plantas com vasinhos para a varanda',p:60,cat:'Casa',k:'planta',c:'#2f8f83',t:'sal',sp:[['Espécies','jiboia, costela-de-adão, samambaia, maranta, peperômia'],['Luz','meia-sombra (pega pouco sol)'],['Vasinhos','terracota, de 12 a 20 cm, ou jardineira de grade']],alt:'Floricultura do bairro é perfeita. Pode ser uma só ou um kit de 3.',q:'kit vasos terracota plantas meia sombra',sh:['ml','m','s']},
+{id:'espelheira',n:'Armário com espelho (espelheira) e LED',p:250,cat:'Banho e cama',k:'espe',c:'#8fa98a',t:'sal',sp:[['Tamanho','até 70 cm de largura × 70 de altura, fundo até 14 cm'],['Tipo','armário com portas de espelho (é onde ficam as makes)'],['Luz','LED na frente do rosto, branco neutro 4000 K']],alt:'Ex.: Armário Veneza 68 cm com LED ou Espelheira Yescasa 2 portas com LED (MadeiraMadeira). Espelho sem armário não serve.',q:'espelheira banheiro led 2 portas',sh:['m','ml','a']},
+{id:'chuveiro',n:'Chuveiro eletrônico',p:150,cat:'Banho e cama',k:'chuv',c:'#f08a2c',t:'lar',sp:[['Tipo','elétrico 220 V, eletrônico (escolhe a temperatura girando)'],['Potência','a que a Luiza confirmar (manual do apê)'],['Cor','branco, preto ou cromado']],alt:'Ex.: Lorenzetti Lorenshower eletrônica ou Lorenzetti Top Jet multitemperaturas, na voltagem 220 V.',q:'chuveiro eletronico 220v lorenzetti lorenshower',sh:['ml','m','b']},
+{id:'box',n:'Box de vidro para o banheiro',p:750,cat:'Banho e cama',k:'box',c:'#2f8f83',t:'agua',sp:[['Tipo','frontal de correr, vidro temperado 8 mm'],['Largura','~78 cm (medir na obra)'],['Perfil','preto ou cromado']],alt:'Presente para juntar a turma: é feito e instalado por vidraceiro, sob medida.',q:'box banheiro vidro temperado correr',sh:['m','ml','b']},
+{id:'planta-pendente',n:'Planta pendente para a estante',p:45,cat:'Casa',k:'planta',c:'#3fa597',t:'agua',sp:[['Espécies','jiboia, filodendro-brasil ou peperômia pendente (as que escorrem)'],['Vasinho','até 14 cm, terracota (a prateleira tem 25 cm de fundo)'],['Onde vai','na prateleira de livros de cima, escorrendo sobre a TV']],alt:'Com prato embaixo para não molhar os livros.',q:'jiboia vaso terracota pequeno',sh:['ml','m','s']},
+{id:'planta-banheiro',n:'Vasinhos para a prateleira do banheiro',p:45,cat:'Casa',k:'planta',c:'#2f8f83',t:'sal',sp:[['Espécies','samambaia, peperômia, zamioculca ou maranta (gostam de umidade)'],['Vasinhos','2 ou 3, de 10 a 14 cm, terracota ou cerâmica esmaltada'],['Onde vai','na prateleira sobre o vaso, embaixo da janela']],alt:'Plantinhas pequenas que aguentam pouca luz.',q:'kit vasinhos ceramica plantas pequenas',sh:['ml','m','s']},
+{id:'lixinho',n:'Lixinho para o banheiro',p:40,cat:'Banho e cama',k:'lixb',c:'#b4532f',t:'terra',sp:[['Capacidade','5 L'],['Tipo','com tampa e pedal'],['Cor','terracota, branco ou inox']],alt:'Qualquer lixeira pequena com tampa serve.',q:'lixeira banheiro 5 litros pedal',sh:['m','ml','s']},
+{id:'filtro',n:'Filtro de barro do Vale do Jequitinhonha',p:655,cat:'Cozinha',k:'filtro',c:'#b4532f',t:'terra',sp:[['Peça','feito à mão pela artesã Lilia, pintado em tons do barro'],['Capacidade','3 L'],['Material','barro, peça única (cada uma sai diferente)']],alt:'Esse é o escolhido pela Luiza: R$ 690 ou R$ 655,50 no Pix, em até 3x sem juros. Vale outro filtro de barro pintado à mão parecido.',url:'https://sassademinas.com.br/produtos/filtro-de-barro-vale-do-jequitinhonha/',urln:'Sassá de Minas',q:'filtro de barro pintado a mao jequitinhonha',sh:['ml']},
+{id:'liquidificador',n:'Liquidificador',p:90,cat:'Cozinha',k:'liq',c:'#f08a2c',t:'lar',sp:[['Voltagem','220 V'],['Jarra','2 L, de vidro ou inquebrável'],['Cor','laranja, vermelho, preto ou inox']],alt:'Ex.: Walita Daily RI2110 ou Mondial Easy Power.',q:'liquidificador 220v',sh:['m','ml','b']},
+{id:'geladeira',n:'Geladeira (branca, envelopada de cinza)',p:1650,cat:'Cozinha',k:'gel',c:'#9aa5a3',t:'agua',sp:[['Largura','até 65 cm (o vão tem 70)'],['Altura','até 1,90 m (tem armário em cima)'],['Tipo','branca, 220 V; a Luiza envelopa com adesivo cinza']],alt:'Presente para juntar a turma. Ex.: Electrolux RE31 (240 L, 1 porta), Consul CRD37MB (332 L) ou Electrolux DC35A (260 L). Confira a largura antes.',q:'geladeira cycle defrost 220v branca',sh:['ml','m','b']},
+{id:'pendente',n:'Pendente vermelho',p:120,cat:'Casa',k:'pend',c:R,t:'red',sp:[['Formato','cone, de metal ou tecido'],['Tamanho','20 a 30 cm'],['Cor','vermelho']],alt:'Fica sobre a mesinha redonda.',q:'pendente cone vermelho',sh:['m','ml','a']},
+{id:'lixeira',n:'Lixeira de embutir na pia',p:80,cat:'Cozinha',k:'lixo',c:'#5b6765',t:'agua',sp:[['Capacidade','5 L'],['Material','inox, tampa no nível da pedra']],alt:'Tramontina ou parecida de 5 L.',q:'lixeira de embutir pia inox 5 litros',sh:['m','ml','a']},
+{id:'rede',n:'Rede para a varanda',p:240,cat:'Casa',k:'rede',c:LA,t:'lar',sp:[['Tamanho','pequena, até 3 m de ponta a ponta'],['Material','algodão'],['Cor','laranja, cru ou listrada']],alt:'Se for maior, junto um par de encurtadores.',q:'rede de descanso algodao pequena apartamento',sh:['ml','m','a']},
+{id:'mesinha',n:'Mesinha redonda Ø 60',p:540,cat:'Casa',k:'mesar',c:'#b07a4f',t:'sal',sp:[['Tamanho','tampo Ø 60 cm, altura 75 cm'],['Pé','central, com base (disco ou cruz) de até 35 cm'],['Cor','madeira ou branca (preto não)']],alt:'Ex.: Mesa Cone 60 cm em freijó (confira a largura da base). Pé central é obrigatório para os 2 banquinhos entrarem embaixo. Presente para juntar a turma.',q:'mesa redonda 60cm pe central madeira',sh:['m','ml','a']},
+{id:'banquetas',n:'Par de banquinhos de madeira',p:150,cat:'Casa',k:'mesa',c:'#b07a4f',t:'terra',sp:[['Altura','42 a 47 cm (entram embaixo da mesinha)'],['Assento','até 28 cm, redondo ou quadrado'],['Material','madeira natural, pés retos (não abertos)']],alt:'Banquinho simples de madeira, tipo de feira ou de marcenaria. Confira a medida do assento antes de comprar.',q:'banqueta baixa madeira macica 45cm',sh:['ml','m','s']},
+{id:'cooktop',n:'Cooktop de indução 2 bocas',p:660,cat:'Cozinha',k:'cook',c:A,t:'agua',sp:[['Largura','até 29 cm'],['Voltagem','220 V'],['Tipo','indução, de embutir']],alt:'Ex.: Electrolux IE3LP. Bom para juntar a turma.',q:'cooktop inducao 2 bocas',sh:['m','b','ml']}
+];
+const PR=[['Todos',0,1e9],['Até R$ 50',0,50],['R$ 50 a 100',51,100],['R$ 100 a 200',101,200],['R$ 200 a 500',201,500],['Acima de R$ 500',501,1e9]];
+const CT=['Tudo','Cozinha','Mesa','Banho e cama','Casa'];
+let pr=0,ct='Tudo',bought=new Map(),db=null,cur=null,mine;
+try{mine=new Set(JSON.parse(localStorage.getItem('cha-mine')||'[]'))}catch(e){mine=new Set()}
+const saveMine=()=>{try{localStorage.setItem('cha-mine',JSON.stringify([...mine]))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const brl=n=>'R$ '+n.toLocaleString('pt-BR');
+$('prices').innerHTML=PR.map((x,i)=>`<button class="chip" type="button" data-p="${i}" aria-pressed="${i===0}">${x[0]}</button>`).join('')+`<a class="chip jump" href="#vaquinha">Não achou o que queria?</a>`;
+$('cats').innerHTML=CT.map(x=>`<button class="chip" type="button" data-c="${x}" aria-pressed="${x==='Tudo'}">${x}</button>`).join('');
+items.sort((a,b)=>a.p-b.p);
+$('grid').innerHTML=items.map(it=>`<article class="card" id="c-${it.id}" style="--tone:${T[it.t]}">
+<div class="pic">${ico(it.k,it.c)}<span class="tag">Já comprado</span></div>
+<div class="body">
+<div class="top"><h3>${it.n}</h3><div class="price">${brl(it.p)}<small>a partir de</small></div></div>
+<ul class="specs">${it.sp.map(s=>`<li><b>${s[0]}:</b> ${s[1]}</li>`).join('')}</ul>
+<p class="alt">${it.alt}</p>
+<div class="shops">${it.url?`<a href="${it.url}" target="_blank" rel="noopener">${it.urln}</a>`:''}${it.sh.map(k=>`<a href="${S[k][1](it.q)}" target="_blank" rel="noopener">${S[k][0]}</a>`).join('')}</div>
+<p class="who"></p>
+<button class="buy" type="button" data-id="${it.id}">Vou dar esse</button>
+<button class="undo" type="button" data-u="${it.id}">Marquei errado, desmarcar</button>
+</div></article>`).join('');
+function apply(){
+ const [,lo,hi]=PR[pr],hide=$('hide').checked;let n=0,f=0;
+ for(const it of items){
+  const el=$('c-'+it.id),b=bought.get(it.id),done=!!b;
+  el.classList.toggle('done',done);el.classList.toggle('mine',done&&mine.has(it.id));
+  const btn=el.querySelector('.buy');btn.disabled=done;btn.textContent=done?'Já comprado':'Vou dar esse';
+  el.querySelector('.who').textContent=done?(b.nome?'Presente de '+b.nome:'Alguém já garantiu esse'):'';
+  const show=it.p>=lo&&it.p<=hi&&(ct==='Tudo'||it.cat===ct)&&!(hide&&done);
+  el.style.display=show?'':'none';if(show)n++;if(!done)f++;
+ }
+ $('count').textContent=`${n} na tela · ${f} de ${items.length} ainda livres`;
+ $('empty').style.display=n?'none':'block';
+}
+document.querySelector('.bar').addEventListener('click',e=>{
+ const b=e.target.closest('.chip');if(!b||b.classList.contains('jump'))return;
+ if(b.dataset.p!=null){pr=+b.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ else{ct=b.dataset.c;document.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+ apply();
+});
+$('hide').addEventListener('change',apply);
+const dlg=$('dlg');
+function close(){dlg.classList.remove('on');cur=null}
+$('grid').addEventListener('click',async e=>{
+ const b=e.target.closest('.buy'),u=e.target.closest('.undo');
+ if(b&&!b.disabled){cur=items.find(x=>x.id===b.dataset.id);$('dd').textContent=cur.n+'. Marque só depois de comprar (ou ter certeza que vai comprar).';$('dm').textContent='';$('dok').disabled=false;dlg.classList.add('on');$('nm').focus()}
+ if(u&&db){const id=u.dataset.u;try{await db.doc('comprados/'+id).delete();mine.delete(id);saveMine()}catch(err){alertMsg(u,'Não deu para desmarcar. Avise a Luiza.')}}
+});
+function alertMsg(el,t){const p=el.closest('.body').querySelector('.who');p.textContent=t;p.style.display='block'}
+$('dc').addEventListener('click',close);
+dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.classList.contains('on'))close()});
+$('dok').addEventListener('click',async()=>{
+ if(!cur)return;const it=cur;
+ if(!db){$('dm').textContent='Daqui não dá para marcar (é preciso entrar com uma conta convidada). Manda uma mensagem para a Luiza dizendo que você vai dar: '+it.n+'.';return}
+ if(bought.has(it.id)){$('dm').textContent='Opa, alguém acabou de marcar esse. Escolhe outro?';return}
+ $('dok').disabled=true;$('dm').textContent='Marcando…';
+ try{const ref=db.doc('comprados/'+it.id);const s=await ref.get();if(s.exists){$('dm').textContent='Opa, alguém acabou de marcar esse. Escolhe outro?';return}
+  await ref.set({nome:$('nm').value.trim().slice(0,40),em:Date.now()});mine.add(it.id);saveMine();bought.set(it.id,{nome:$('nm').value.trim()});apply();$('nm').value='';close()}
+ catch(err){$('dok').disabled=false;$('dm').textContent='Não deu para marcar aqui (seu acesso só permite ver). Manda uma mensagem para a Luiza dizendo que você vai dar: '+it.n+'.'}
+});
+
+const META=7500;let total=0;
+function bat(){const p=Math.min(100,Math.round(total/META*100));$('fill').style.width=p+'%';$('pct').textContent=p+'%';$('sum').textContent=brl(Math.round(total))}
+$('pixc').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('49349518813');$('pixc').textContent='Chave copiada'}catch(e){$('pixc').textContent='Copie: 493.495.188-13'}});
+$('vf').addEventListener('submit',async e=>{e.preventDefault();
+ const v=parseFloat($('vv').value.replace(/[^0-9,.]/g,'').replace(/\.(?=\d{3}(\D|$))/g,'').replace(',','.'));
+ if(!(v>0&&v<=20000)){$('vmsg').textContent='Digite um valor em reais, por exemplo 50.';return}
+ if(!db){$('vmsg').textContent='Daqui não dá para registrar. Faça o Pix e avise a Luiza do valor.';return}
+ try{const id=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random()).replace(/[^a-z0-9]/gi,'');
+  await db.doc('contribuicoes/'+id).set({valor:Math.round(v*100)/100,nome:$('vn').value.trim().slice(0,40),em:Date.now()});
+  $('vv').value='';$('vn').value='';$('vmsg').textContent='Obrigada! Valor registrado. Não esquece de fazer o Pix.'}
+ catch(err){$('vmsg').textContent='Não deu para registrar aqui. Faça o Pix e avise a Luiza do valor.'}
+});
+bat();
+apply();
+(async()=>{
+ try{db=await window.claude?.use?.('db')}catch(e){db=null}
+ if(!db)return;
+ const t=setTimeout(()=>{},10000);
+ db.collection('contribuicoes').onSnapshot(snap=>{total=snap.docs.reduce((a,d)=>a+(+d.data().valor||0),0);bat()},()=>{});
+ db.collection('comprados').onSnapshot(snap=>{clearTimeout(t);bought=new Map(snap.docs.map(d=>[d.id,d.data()]));apply()},()=>clearTimeout(t));
+})();
+}
+</script>
+</body>
+</html>
